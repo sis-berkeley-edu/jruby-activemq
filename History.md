@@ -1,6 +1,8 @@
 jruby-activemq Changelog
 ========================
 
+- 6.4.0
+  - Updates to apache-activemq release 6.4.0, updates log4j to release 2.26.1
 - 6.2.4
   - Updates to apache-activemq release 6.2.4, updates log4j to release 2.25.4
 - 6.0.1
